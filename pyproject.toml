@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-weather-dashboard"
+version = "0.1.0"
+description = "Terminal weather dashboard — current conditions + 5-step forecast using the OpenWeatherMap free API."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = ["requests>=2.31.0", "python-dotenv>=1.0.0"]
+
+[project.scripts]
+weather-dashboard = "weather:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/weather-dashboard"
+Releases = "https://github.com/Manzi-ol/weather-dashboard/releases"
+
+[tool.setuptools]
+py-modules = ["weather"]
